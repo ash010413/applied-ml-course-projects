@@ -1,0 +1,9 @@
+jupyterlab
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+keras
+prophet
